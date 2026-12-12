@@ -36,13 +36,13 @@ modules:
     sources:
       - type: git
         url: https://github.com/meehl/rusty-path-of-building.git
-        commit: 715cd40b105cebbb326f45b365349ce62f3c1003
+        commit: 1cb76f453fec404f030205c9fa53712b8995596b
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
           is-main-source: true
           version-scheme: semantic
-        tag: v0.3.6
+        tag: v0.3.7
       - cargo-sources.json
 
   - name: extrafiles
